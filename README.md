@@ -1,41 +1,44 @@
-# UX Design Experiment: E-Commerce Application (SwiftCart)
+# Lab-Exercise-5
 
-## Aim
-The UX Design Experiment aims to address critical user experience issues in a real-world digital design context—an **E-Commerce Application (SwiftCart)**—by identifying user pain points, defining structured UX problem statements, selecting appropriate research methods, and creating user personas to guide a user-centered redesign.
+## Name: SRIKANTH K
+## Register Number: 212225240153
+## Aim:
+To analyze user experience problems in two different digital systems (a Health & Wellness App and a Local Harvest E-commerce platform), identify user pain points, and propose UX insights using problem statements, research methods, and user personas through an interactive tab-based interface.
 
----
+## Algorithm:
+Step 1: Start the program and open the UX project webpage.
 
-## Algorithm
-1. Select a real-world digital product scenario (**E-Commerce Application – SwiftCart**).
-2. Identify key user pain points through interviews, surveys, usability testing, and real-world observation.
-3. Define clear UX problem statements using the structured template:  
-   > *"[User] needs a way to [achieve goal] because [obstacle], which results in [impact]."*
-4. Choose and justify suitable UX research methods:
-   - **Moderated Usability Testing** to observe live user friction during product discovery and checkout.
-   - **Online Surveys** to quantify the most frequent causes of cart abandonment and product returns.
-   - **1-on-1 User Interviews** to uncover qualitative insights behind buyer trust and comparison habits.
-   - **Funnel Analytics** to identify the exact screens with the highest drop-off rates.
-5. Create at least two detailed user personas outlining demographics, goals, behaviors, and pain points.
-6. Translate research insights and persona needs into targeted UX design improvements that streamline navigation, product comparison, and checkout.
+Step 2: Create a navigation bar with three tabs – Home, Scenario 1, and Scenario 2.
 
----
+Step 3: Design the Home tab to display the project overview and GitHub repository link.
 
-## Output
+Step 4: Create Scenario 1 interface representing the Health & Wellness App dashboard.
 
-### E-Commerce Application (SwiftCart)
-Identified key challenges such as hidden delivery and platform fees at checkout, forced account creation, cluttered search results, resetting filters, and unclear sizing or technical specifications.
+Step 5: Display daily wellness tracking goals such as exercise, sleep, water intake, meditation, and meals.
 
-#### Problem Statements Defined
-- **Busy online shoppers** need a way to **see the exact final price and complete checkout in under a minute** because **hidden delivery fees and mandatory account registration interrupt the final step**, which results in **high cart abandonment and lost trust in the platform**.
-- **Detail-oriented buyers** need a way to **filter products accurately and compare verified specs or sizing side-by-side** because **search results are cluttered with irrelevant listings and vague descriptions**, which results in **decision fatigue, wrong orders, and increased product returns**.
+Step 6: Show a generic wellness tip to demonstrate the problem of impersonal suggestions.
 
-#### Designed Features & UX Improvements
-- Upfront, all-inclusive pricing displaying total cost (product, tax, and delivery) directly on product and cart screens.
-- Streamlined guest checkout and quick-pay options to remove mandatory registration barriers.
-- Persistent search filters and a side-by-side product comparison tool with verified specs and standardized size charts.
-- Clear, plain-language return and exchange policies displayed prominently near the **"Buy Now"** button.
+Step 7: Identify and display the UX pain point where users feel overwhelmed by too many tracking tasks.
 
-#### Persona-Driven Alignment
-Created two primary personas to guide feature prioritization and simplify user flows:
-- **Karthik Subramanian** *(Time-Pressed Commuter)*: Focused on speed, mobile convenience, and pricing transparency.
-- **Priya Nair** *(Cautious Bargain Shopper)*: Focused on product comparisons, accurate sizing, and reliable returns.
+Step 8: Create Scenario 2 interface representing a Local Harvest E-commerce shopping cart.
+
+Step 9: Display a product item with price and substitution policy information.
+
+Step 10: Provide a preference input field for alternative product selection.
+
+Step 11: Highlight the UX issue where users cannot properly control substitution preferences.
+
+Step 12: Display the diagnosis explaining the user friction caused by unclear substitution policies.
+
+Step 13: Allow users to switch between scenarios using tab navigation.
+
+Step 14: End the program.
+
+## Output:
+<img width="1911" height="1040" alt="image" src="https://github.com/user-attachments/assets/7cdae46e-d0df-4564-ae77-835a26dd7aa5" />
+<img width="1914" height="1036" alt="image" src="https://github.com/user-attachments/assets/991f883e-cdac-437b-94e5-b664196f3d84" />
+<img width="1912" height="1033" alt="image" src="https://github.com/user-attachments/assets/e345f4ec-be54-4cf5-8257-47b22bf482a7" />
+
+## Result:
+Thus, the UX analysis for two different scenarios was successfully implemented using a tab-based interface. The system demonstrates how poor personalization and lack of user control can create usability problems in digital products. The interface clearly highlights the user pain points and helps in understanding UX issues in health applications and e-commerce platforms.
+
